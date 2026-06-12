@@ -1,0 +1,16 @@
+{% extends 'layout.html' %}
+{% block content %}
+<div>
+    {%if email %}
+    <h1> {{email}}</h1>
+    {%endif%}
+    <h1>Upload</h1>
+    <form method="post" enctype="multipart/form-data">
+        {{form.hidden_tag()}}
+        {{form.file.label}}
+        {{form.file()}}
+
+        {{form.submit()}}
+    <h3> This is the home layout</h3>
+</div>
+{% endblock%}

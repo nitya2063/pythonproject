@@ -1,0 +1,13 @@
+.container_main{
+    margin:20px;
+    border:2px solid black;
+}
+.nitya{
+    background-color: blue;
+}
+.alert-success{
+    color:green;
+}
+.alert_error{
+    color:red;
+}
